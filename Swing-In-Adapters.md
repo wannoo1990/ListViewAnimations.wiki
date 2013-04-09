@@ -66,6 +66,6 @@ This particular example makes the views animate diagonally in from bottom right.
 ### Custom `AnimationAdapter`s
 If the prepared `AnimationAdapter`s don't suit your needs, you can implement your own `AnimationAdapter`. Extend one of the following classes:
 
-* ResourceAnimationAdapter
-* SingleAnimationAdapter
-* AnimationAdapter
+* [ResourceAnimationAdapter](https://github.com/nhaarman/ListViewAnimations/wiki/ResourceAnimationAdapter)
+* [SingleAnimationAdapter](https://github.com/nhaarman/ListViewAnimations/wiki/SingleAnimationAdapter)
+* [AnimationAdapter](https://github.com/nhaarman/ListViewAnimations/wiki/AnimationAdapter)
