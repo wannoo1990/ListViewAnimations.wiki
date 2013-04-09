@@ -48,3 +48,24 @@ In code:
 			return tv;
 		}
 	}
+
+## Advanced
+
+### Multiple `AnimationAdapter`s
+You can use multiple `AnimationAdapter`s on your `ListView`. Just stack them on top of eachother:
+
+    MyListAdapter mAdapter = new MyListAdapter(this, getItems());
+    SwingRightInAnimationAdapter swingRightInAnimationAdapter = new SwingRightInAnimationAdapter(mAdapter);
+    SwingBottomInAnimationAdapter swingBottomInAnimationAdapter = new SwingBottomInAnimationAdapter(swingRightInAnimationAdapter);
+
+    swingRightInAnimationAdapter.setListView(getListView());
+    getListView().setAdapter(swingBottomInAnimationAdapter);
+
+This particular example makes the views animate diagonally in from bottom right.
+
+### Custom `AnimationAdapter`s
+If the prepared `AnimationAdapter`s don't suit your needs, you can implement your own `AnimationAdapter`. Extend one of the following classes:
+
+* ResourceAnimationAdapter
+* SingleAnimationAdapter
+* AnimationAdapter
