@@ -1,0 +1,50 @@
+If you want to animate your list items when they first appear, you can follow this guide.
+
+## Quick-start
+To use one of the default animations for your list items, you can use one of the classes in the `.swinginadapters.prepared` package:
+
+* `ScaleInAnimationAdapter`
+* `SwingBottomInAnimationAdapter`
+* `SwingLeftInAnimationAdapter`
+* `SwingRightInAnimationAdapter`
+
+Steps for using these classes:
+
+* Implement your own `BaseAdapter`, or reuse an existing one;
+* Create a new `AnimationAdapter` of your choice, providing your `BaseAdapter` in its constructor;
+* Set your `ListView` to your `AnimationAdapter`;
+* Set your `AnimationAdapter` to your `ListView`.
+
+In code:
+
+	@Override
+	protected void onCreate(Bundle savedInstanceState) {
+		super.onCreate(savedInstanceState);
+
+		MyListAdapter mAdapter = new MyListAdapter(this, getItems());
+		SwingRightInAnimationAdapter swingRightInAnimationAdapter = new SwingRightInAnimationAdapter(mAdapter);
+
+		// Assign the ListView to the AnimationAdapter and vice versa
+		swingRightInAnimationAdapter.setListView(getListView());
+		getListView().setAdapter(swingRightInAnimationAdapter);
+	}
+
+	private class MyListAdapter extends com.haarman.listviewanimations.ArrayAdapter<String> {
+
+		private Context mContext;
+
+		public MyListAdapter(Context context, ArrayList<String> items) {
+			super(items);
+			mContext = context;
+		}
+
+		@Override
+		public View getView(int position, View convertView, ViewGroup parent) {
+			TextView tv = (TextView) convertView;
+			if (tv == null) {
+				tv = (TextView) LayoutInflater.from(mContext).inflate(R.layout.list_row, parent, false);
+			}
+			tv.setText(getItem(position));
+			return tv;
+		}
+	}
