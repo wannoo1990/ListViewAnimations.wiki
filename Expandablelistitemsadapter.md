@@ -4,6 +4,8 @@ Adding smooth expandable items to your `ListView`s is very simple:
 * (Optionally) You can provide a custom `ViewGroup` to serve as the 'master' `View`, it should contain two `ViewGroup`s. Provide your 'master' `ViewGroup` layout resource id, and the two 'child' `ViewGroup`s' resource id's in the `ExpandableListItemAdapter` constructor.
 * Create a new instance of your `ExpandableListItemAdapter` and set it to your `ListView'!
 
+The title `View` is shown when the list item is collapsed, the content `View` is shown together with the title `View` when the list item is expanded.
+
 Example:
 
     private static class MyExpandableListItemAdapter extends ExpandableListItemAdapter<Integer> {
