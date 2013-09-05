@@ -3,6 +3,7 @@ If you want to animate your list items when they first appear, you can follow th
 ## Quick-start
 To use one of the default animations for your list items, you can use one of the classes in the `.swinginadapters.prepared` package:
 
+* `AlphaInAnimationAdapter`
 * `ScaleInAnimationAdapter`
 * `SwingBottomInAnimationAdapter`
 * `SwingLeftInAnimationAdapter`
