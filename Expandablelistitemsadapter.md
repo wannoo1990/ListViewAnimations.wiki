@@ -12,8 +12,8 @@ Example:
 
 		/*
 		 * This will create a new ExpandableListItemAdapter, providing a custom layout resource, 
-                 * and the two child ViewGroups' id's. If you don't want this, just pass either just the
-                 * Context, or the Context and the List<T> up to super.
+             * and the two child ViewGroups' id's. If you don't want this, just pass either just the
+             * Context, or the Context and the List<T> up to super.
 		 */
 		private MyExpandableListItemAdapter(Context context, List<Integer> items) {
 			super(context, R.layout.activity_expandablelistitem_card, R.id.activity_expandablelistitem_card_parent, R.id.activity_expandablelistitem_card_content, items);
