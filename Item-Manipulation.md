@@ -4,4 +4,4 @@ It also contains a `ExpandableListItemAdapter` which allows you to expand your l
 ## Functionalities
 * [Animate Dismissal](https://github.com/nhaarman/ListViewAnimations/wiki/AnimateDismissAdapter)
 * [Swipe-To-Dismiss](https://github.com/nhaarman/ListViewAnimations/wiki/Swipe-To-Dismiss)
-* [ExpandableListItemsAdapter](https://github.com/nhaarman/ListViewAnimations/wiki/ExpandableListItemsAdapter)
+* [ExpandableListItemAdapter](https://github.com/nhaarman/ListViewAnimations/wiki/ExpandableListItemAdapter)
