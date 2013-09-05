@@ -1,4 +1,4 @@
 Here you'll find all the documentation you'll need to start using ListViewAnimations in your application. If you find any bugs, help yourself and others by creating a ticket in the "Issues" menu above.
 
-### [Swing In Adapters](https://github.com/nhaarman/ListViewAnimations/wiki/Swing-In-Adapters)
+### [Appearance Animations](https://github.com/nhaarman/ListViewAnimations/wiki/Swing-In-Adapters)
 ### [Item Manipulation](https://github.com/nhaarman/ListViewAnimations/wiki/Item-Manipulation)
