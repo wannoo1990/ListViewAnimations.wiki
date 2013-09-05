@@ -1,5 +1,5 @@
 The `.itemmanipulation` package offers animations regarding dismissal of list items.
-It also contains a `ListAdapter` which allows you to expand your list items smoothly.
+It also contains a `ExpandableListItemAdapter` which allows you to expand your list items smoothly.
 
 ## Classes
 * [AnimateDismissAdapter](https://github.com/nhaarman/ListViewAnimations/wiki/AnimateDismissAdapter)
