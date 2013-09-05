@@ -70,3 +70,5 @@ If the prepared `AnimationAdapter`s don't suit your needs, you can implement you
 * [ResourceAnimationAdapter](https://github.com/nhaarman/ListViewAnimations/wiki/ResourceAnimationAdapter)
 * [SingleAnimationAdapter](https://github.com/nhaarman/ListViewAnimations/wiki/SingleAnimationAdapter)
 * [AnimationAdapter](https://github.com/nhaarman/ListViewAnimations/wiki/AnimationAdapter)
+
+Have a look at the prepared `AnimationAdapter`s for how to implement them.
