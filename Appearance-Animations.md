@@ -26,7 +26,7 @@ In code:
 		SwingRightInAnimationAdapter swingRightInAnimationAdapter = new SwingRightInAnimationAdapter(mAdapter);
 
 		// Assign the ListView to the AnimationAdapter and vice versa
-		swingRightInAnimationAdapter.setListView(getListView());
+		swingRightInAnimationAdapter.setAbsListView(getListView());
 		getListView().setAdapter(swingRightInAnimationAdapter);
 	}
 
