@@ -30,7 +30,7 @@ In code:
 		getListView().setAdapter(swingRightInAnimationAdapter);
 	}
 
-	private class MyListAdapter extends com.haarman.listviewanimations.ArrayAdapter<String> {
+	private class MyListAdapter extends com.nhaarman.listviewanimations.ArrayAdapter<String> {
 
 		private Context mContext;
 
