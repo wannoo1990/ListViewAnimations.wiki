@@ -1,6 +1,6 @@
 # Please do!
 
-We're happy to view and accept pull requests. However, it is important to follow these guidelines if you want to contribute.
+I'm happy to view and accept pull requests. However, it is important to follow these guidelines if you want to contribute.
 
 # General steps
 
