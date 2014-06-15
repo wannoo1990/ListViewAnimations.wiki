@@ -30,6 +30,13 @@ cd ../compatibility-v7-appcompat
 mvn install
 ```
 
+###Install the `support-annotations artifact`
+
+```sh
+cp $ANDROID_HOME/extras/android/m2repository/com/android/support/support-annotations <maven_repo>/com/android/support
+```
+TODO: How `maven-android-sdk-deployer` can install this.
+
 ###Update `settings.xml`
 
 This is only needed for the release build.
@@ -60,7 +67,7 @@ In the main folder of the project, execute:
 mvn install -DskipTests
 ```
 
-This will create a *jar*, *sources* and *javadoc* for both projects (**library** and **example**), *apklib* for the **library** and debuggable *apk* for the **example**.
+This will create a *jar*, *sources* and *javadoc* for both projects (**lib-core**, **lib-manipulation** and **example**), *apklib* for **lib-core** and **lib-manipulation**, finally an *apk* for the **example**.
 
 Building release version
 ----
@@ -71,4 +78,9 @@ In the main folder of the project, execute:
 mvn install -DskipTests -P release
 ```
 
-This will create a *jar*, *sources* and *javadoc* for both projects (**library** and **example**), *apklib* for the **library** and a non-debuggable, zipaligned * apk* for the **example**. All artifacts will be signed with your signature.
+This will create a *jar*, *sources* and *javadoc* for both projects (**lib-core**, **lib-manipulation** and **example**), *apklib* for the **lib-core** and **lib-manipulation**, finally a non-debuggable, zipaligned * apk* for the **example**. All artifacts will be signed with your signature.
+
+Testing
+----
+
+Currently testing is not possible with the maven configuration, this is why the `-DskipTests` attribute is passed in the scripts above. If you know how can these type of tests can be run with maven, please let us know or better, create a [pull request](https://github.com/nhaarman/ListViewAnimations/compare)!
