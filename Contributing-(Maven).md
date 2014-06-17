@@ -19,7 +19,7 @@ mvn install -P 4.4 -Dplatform.android.groupid=com.google.android -Dplatform.andr
 ###Install the `android support artifact`
 
 ```sh
-cd compatibility-v4
+cd extras/compatibility-v4
 mvn install -Dextras.compatibility.v4.groupid=com.google.android -Dextras.compatibility.v4.artifactid=support-v4
 ```
 
@@ -33,9 +33,9 @@ mvn install
 ###Install the `support-annotations artifact`
 
 ```sh
-cp $ANDROID_HOME/extras/android/m2repository/com/android/support/support-annotations <maven_repo>/com/android/support
+cd ../../repositories/android-m2repository
+mvn install
 ```
-TODO: How `maven-android-sdk-deployer` can install this.
 
 ###Update `settings.xml`
 
